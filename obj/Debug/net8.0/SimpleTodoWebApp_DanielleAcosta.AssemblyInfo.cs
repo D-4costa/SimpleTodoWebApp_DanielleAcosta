@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleTodoWebApp_DanielleAcosta")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb3f896dd50c5b460c1ba7cb01faf9a4af72546a")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleTodoWebApp_DanielleAcosta")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleTodoWebApp_DanielleAcosta")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
