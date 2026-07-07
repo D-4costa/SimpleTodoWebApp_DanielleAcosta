@@ -1,0 +1,271 @@
+/* =====================================================
+   Simple Todo Web App
+   Custom Styles
+===================================================== */
+
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fff8fb;
+    color: #4d4d4d;
+
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main content */
+main {
+    flex: 1;
+}
+
+/* ===========================
+   Navigation Bar
+=========================== */
+
+.navbar {
+    background: linear-gradient(90deg, #f8a8c8, #f6bfd8) !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white !important;
+}
+
+.navbar-brand i {
+    margin-right: 8px;
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #d96c9d;
+    font-weight: 700;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+    overflow: hidden;
+}
+
+.card-header {
+    background: #ffd8e8;
+    color: #7a4560;
+    font-weight: bold;
+    border: none;
+}
+
+.card-body {
+    background: white;
+}
+
+/* ===========================
+   Table
+=========================== */
+
+.table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.table thead {
+    background: #ffd6e7;
+}
+
+.table th {
+    color: #7a4560;
+    border: none;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ===========================
+   Completed task
+=========================== */
+
+.completed-task {
+    text-decoration: line-through;
+    color: gray;
+    opacity: .75;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn {
+    border-radius: 10px;
+    transition: .2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background: #f48fb1;
+    border-color: #f48fb1;
+}
+
+.btn-primary:hover {
+    background: #eb78a1;
+    border-color: #eb78a1;
+}
+
+.btn-success {
+    background: #b7e4c7;
+    border-color: #b7e4c7;
+    color: #2f5d3f;
+}
+
+.btn-success:hover {
+    background: #a2dbb7;
+    border-color: #a2dbb7;
+    color: #2f5d3f;
+}
+
+.btn-danger {
+    background: #f6b0c1;
+    border-color: #f6b0c1;
+}
+
+.btn-danger:hover {
+    background: #ee9eb3;
+    border-color: #ee9eb3;
+}
+
+/* ===========================
+   Forms
+=========================== */
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #f4bfd2;
+}
+
+.form-control:focus {
+    border-color: #f48fb1;
+    box-shadow: 0 0 0 .2rem rgba(244, 143, 177, .25);
+}
+
+/* ===========================
+   Badges
+=========================== */
+
+.badge.bg-success {
+    background: #b8e6c6 !important;
+    color: #2e6b46;
+}
+
+.badge.bg-warning {
+    background: #ffe4ef !important;
+    color: #a04a72 !important;
+}
+
+/* ===========================
+   Alerts
+=========================== */
+
+.alert-success {
+    border-radius: 12px;
+}
+
+.alert-danger {
+    border-radius: 12px;
+}
+
+.alert-info {
+    border-radius: 12px;
+}
+
+/* ===========================
+   Statistics Cards
+=========================== */
+
+.stats-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #d96c9d;
+}
+
+.stats-title {
+    color: #777;
+    margin-bottom: .3rem;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer {
+    margin-top: auto;
+
+    background: white;
+
+    border-top: 2px solid #ffd6e7;
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: #777;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ===========================
+   Small animation
+=========================== */
+
+.card,
+.table {
+    animation: fadeIn .35s ease-in-out;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
